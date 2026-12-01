@@ -1,0 +1,16 @@
+{
+  "name": "ello-nordeste-materiais-graficos",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "node src/generate.mjs",
+    "render": "node src/render-pdf.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "jsqr": "^1.4.0",
+    "pdfjs-dist": "^6.5.438",
+    "puppeteer-core": "^25.19.0",
+    "qrcode": "^1.5.4"
+  }
+}
