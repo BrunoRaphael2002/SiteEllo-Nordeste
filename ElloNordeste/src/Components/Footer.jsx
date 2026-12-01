@@ -1,70 +1,49 @@
-// src/components/Footer.jsx
-import React from 'react';
-import Logo from "../assets/logorv.png";
-import { Facebook, Instagram, Linkedin, MapPin, Mail, Phone } from 'lucide-react';
+import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
+import logo from "../assets/logorv.png";
 
 export default function Footer() {
   return (
-    <footer className="bg-gray-900 text-gray-200 pt-12 pb-6">
-      <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
-        {/* Logo e Descrição */}
-        <div className="flex flex-col items-start">
-          <img src={Logo} alt="Ello Nordeste Logo" className="w-36 mb-4" />
-          <p className="text-sm text-gray-400">
-            ELLO NORDESTE<br />
-            Administradora de Condomínios
-          </p>
+    <footer className="site-footer">
+      <div className="container site-footer__main">
+        <div className="site-footer__brand">
+          <a href="#inicio" aria-label="Voltar ao início">
+            <img src={logo} alt="Ello Administração de Condomínios" />
+          </a>
+          <p>Gestão condominial com experiência, transparência e cuidado desde 1987.</p>
+          <span>Tranquilidade é saber que seu condomínio está em boas mãos.</span>
         </div>
 
-        {/* Navegação */}
-        <div>
-          <h3 className="text-lg font-semibold mb-4 text-white">Navegação</h3>
-          <ul className="space-y-2 text-sm">
-            <li><a href="#sobre" className="hover:text-white transition-colors">Sobre</a></li>
-            <li><a href="#servicos" className="hover:text-white transition-colors">Serviços</a></li>
-            <li><a href="#contato" className="hover:text-white transition-colors">Contato</a></li>
-          </ul>
+        <div className="site-footer__column">
+          <h2>Navegação</h2>
+          <a href="#sobre">Sobre a Ello</a>
+          <a href="#solucoes">Soluções</a>
+          <a href="#tecnologia">Tecnologia</a>
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#diagnostico">Solicitar proposta</a>
         </div>
 
-        {/* Contato */}
-        <div>
-          <h3 className="text-lg font-semibold mb-4 text-white">Contato</h3>
-          <ul className="space-y-3 text-sm text-gray-400">
-            <li className="flex items-center gap-2">
-              <Phone className="w-5 h-5 text-blue-500" />
-              <a href="tel:+558399131657" className="hover:text-white transition-colors">(83)99131-6577</a>
-            </li>
-            <li className="flex items-center gap-2">
-              <Mail className="w-5 h-5 text-blue-500" />
-              <a href="mailto:cristiano@ellonordeste.com.br" className="hover:text-white transition-colors">cristiano@ellonordeste.com.br</a>
-            </li>
-            <li className="flex items-start gap-2">
-              <MapPin className="w-5 h-5 text-blue-500 mt-1" />
-              <span>AV. Maria Rosa 1458, Manaíra<br />João Pessoa – PB</span>
-            </li>
-          </ul>
+        <div className="site-footer__column">
+          <h2>Acesso rápido</h2>
+          <a href="https://grupoello2017.superlogica.net/clients/areadocondomino/" target="_blank" rel="noreferrer">
+            Área do condomínio <ArrowUpRight size={15} />
+          </a>
+          <a href="#video">Vídeo institucional</a>
+          <a href="#duvidas">Dúvidas frequentes</a>
         </div>
 
-        {/* Redes Sociais */}
-        <div>
-          <h3 className="text-lg font-semibold mb-4 text-white">Redes Sociais</h3>
-          <div className="flex items-center gap-4">
-            <a href="#" aria-label="Facebook" className="hover:text-white transition-colors">
-              <Facebook className="w-6 h-6 text-gray-400 hover:text-blue-500" />
-            </a>
-            <a href="#" aria-label="Instagram" className="hover:text-white transition-colors">
-              <Instagram className="w-6 h-6 text-gray-400 hover:text-pink-500" />
-            </a>
-            <a href="#" aria-label="LinkedIn" className="hover:text-white transition-colors">
-              <Linkedin className="w-6 h-6 text-gray-400 hover:text-blue-700" />
-            </a>
-          </div>
+        <div className="site-footer__column site-footer__contact">
+          <h2>Fale com a Ello</h2>
+          <a href="tel:+5583991316577"><Phone size={17} /> (83) 99131-6577</a>
+          <a href="mailto:cristiano@ellonordeste.com.br"><Mail size={17} /> cristiano@ellonordeste.com.br</a>
+          <a href="https://maps.app.goo.gl/3ionWZcNC3yXSW3t5" target="_blank" rel="noreferrer">
+            <MapPin size={17} /> Av. Maria Rosa, 1458<br />Manaíra, João Pessoa — PB
+          </a>
         </div>
       </div>
 
-      {/* Direitos Autorais */}
-      <div className="mt-12 border-t border-gray-800 pt-6 text-center text-sm text-gray-500">
-        © {new Date().getFullYear()} ELLO NORDESTE. Todos os direitos reservados.
+      <div className="container site-footer__bottom">
+        <p>© {new Date().getFullYear()} Ello Nordeste. Todos os direitos reservados.</p>
+        <p>Administração de condomínios em João Pessoa e região.</p>
       </div>
     </footer>
   );

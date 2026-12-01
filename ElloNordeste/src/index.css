@@ -1,19 +1,85 @@
-@import "tailwindcss";
+:root {
+  font-family: "Segoe UI Variable", "Segoe UI", Arial, sans-serif;
+  color: #172235;
+  background: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --navy-950: #04142f;
+  --navy-900: #09204a;
+  --navy-800: #102e5f;
+  --blue-900: #0a367c;
+  --blue-800: #0d489f;
+  --blue-700: #125bc4;
+  --blue-600: #1964e0;
+  --blue-500: #2f78ef;
+  --blue-300: #84aff8;
+  --blue-100: #dbe9ff;
+  --blue-50: #eef5ff;
+  --red-600: #c91832;
+  --red-500: #e02339;
+  --slate-50: #f7f9fc;
+  --slate-100: #eef2f7;
+  --slate-200: #dfe6ef;
+  --slate-400: #92a0b3;
+  --slate-500: #6e7d91;
+  --slate-600: #526176;
+}
 
-/* src/index.css */
+* {
+  box-sizing: border-box;
+}
 
-
-
-/* Estilos globais adicionais */
-html, body {
-  @apply overflow-x-hidden w-full max-w-full;
+html {
   scroll-behavior: smooth;
+  scroll-padding-top: 92px;
 }
 
 body {
-  @apply text-gray-800 bg-white;
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: #fff;
+  overflow-x: hidden;
 }
 
-*, *::before, *::after {
-  @apply box-border;
+body.menu-open {
+  overflow: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+video {
+  max-width: 100%;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+  outline: 3px solid rgba(47, 120, 239, 0.52);
+  outline-offset: 3px;
+}
+
+::selection {
+  color: #fff;
+  background: var(--blue-700);
 }
