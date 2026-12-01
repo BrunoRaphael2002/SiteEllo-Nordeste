@@ -2,14 +2,14 @@
 
 ## Oferta central
 
-Transformar o livreto em um convite para uma **Conversa de Diagnóstico Condominial**, curta e sem compromisso. O objetivo não é vender na portaria; é conquistar uma reunião com síndico ou conselho.
+Transformar o livreto em um convite para uma **Conversa de Diagnóstico Condominial**, curta e sem compromisso. O objetivo não é vender na recepção; é conquistar uma reunião com síndico ou conselho.
 
 ## Campanha porta a porta
 
 1. Mapear condomínios por bairro, porte e perfil antes da visita.
 2. Personalizar uma cinta ou etiqueta: “Material preparado para o Condomínio [nome]”.
 3. Entregar o livreto dentro de envelope nominal ao síndico ou conselho, acompanhado do checklist A6.
-4. Registrar data, responsável da portaria e melhor canal de retorno.
+4. Registrar data, responsável pela recepção e melhor canal de retorno.
 5. Fazer contato em até 48 horas com uma mensagem útil, sem pressão comercial.
 6. Medir visitas ao site pelo QR Code e registrar reuniões geradas por rota.
 

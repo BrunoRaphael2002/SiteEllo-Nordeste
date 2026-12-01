@@ -452,33 +452,33 @@ p {
   font-weight: 650;
 }
 
-.virtual {
+.management {
   display: grid;
   grid-template-columns: 64mm 1fr;
   background: #fff;
 }
 
-.virtual__visual {
+.management__visual {
   position: relative;
   overflow: hidden;
   height: 216mm;
 }
 
-.virtual__visual img {
+.management__visual img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: 63% center;
 }
 
-.virtual__visual::after {
+.management__visual::after {
   position: absolute;
   inset: 0;
   content: "";
   background: linear-gradient(0deg, rgba(4, 20, 47, 0.72), transparent 55%);
 }
 
-.virtual__visual-label {
+.management__visual-label {
   position: absolute;
   z-index: 2;
   right: 7mm;
@@ -487,13 +487,13 @@ p {
   color: #fff;
 }
 
-.virtual__visual-label strong {
+.management__visual-label strong {
   display: block;
   font-size: 16pt;
   line-height: 1.08;
 }
 
-.virtual__visual-label span {
+.management__visual-label span {
   display: block;
   margin-top: 2mm;
   color: #d7e5fa;
@@ -501,41 +501,41 @@ p {
   line-height: 1.35;
 }
 
-.virtual__content {
+.management__content {
   position: relative;
   padding: 15mm 11mm 12mm 10mm;
 }
 
-.virtual__content h2 {
+.management__content h2 {
   margin-top: 4mm;
   font-size: 27pt;
 }
 
-.virtual__content .lede {
+.management__content .lede {
   margin-top: 5mm;
 }
 
-.virtual__stats {
+.management__stats {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 3mm;
   margin-top: 7mm;
 }
 
-.virtual-stat {
+.management-stat {
   padding: 4mm 3.5mm;
   color: #fff;
   background: var(--navy-950);
   border-radius: 3mm;
 }
 
-.virtual-stat strong {
+.management-stat strong {
   display: block;
   font-size: 17pt;
   line-height: 1;
 }
 
-.virtual-stat span {
+.management-stat span {
   display: block;
   margin-top: 1.5mm;
   color: #bed0eb;
@@ -545,20 +545,20 @@ p {
   text-transform: uppercase;
 }
 
-.virtual__list {
+.management__list {
   display: grid;
   gap: 4mm;
   margin-top: 8mm;
 }
 
-.virtual__item {
+.management__item {
   display: grid;
   grid-template-columns: 8mm 1fr;
   gap: 3mm;
   align-items: start;
 }
 
-.virtual__item b {
+.management__item b {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -570,13 +570,13 @@ p {
   border-radius: 50%;
 }
 
-.virtual__item strong {
+.management__item strong {
   display: block;
   color: var(--navy-900);
   font-size: 9.8pt;
 }
 
-.virtual__item span {
+.management__item span {
   display: block;
   margin-top: 1mm;
   color: var(--slate-600);
@@ -584,7 +584,7 @@ p {
   line-height: 1.35;
 }
 
-.virtual__note {
+.management__note {
   margin-top: 7mm;
   padding-top: 4mm;
   color: var(--blue-700);
